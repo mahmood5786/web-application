@@ -6,6 +6,7 @@
     <title>Integer Example</title>
 </head>
 <body>
+
     <p>The integer is: 123</p>
 </body>
 </html>
